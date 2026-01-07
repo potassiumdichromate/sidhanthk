@@ -1,0 +1,11 @@
+{
+  "name": "sidhanth-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website for Sidhanth Kumar Mahto - Blockchain Architect",
+  "scripts": {
+    "dev": "npx serve public",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "author": "Sidhanth Kumar Mahto",
+  "license": "MIT"
+}
